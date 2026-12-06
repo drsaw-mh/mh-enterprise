@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ph_mx73lxfct03le",
+    "patient": "Ben Tan",
+    "number": "INV-1796274331640000",
+    "projectId": "PRJ-20261203-1796274326416000",
+    "method": "Cash",
+    "status": "Ready to pay",
+    "amount": "RM 2855",
+    "procedure": "Therapy / Therapy / Individual therapy",
+    "price": "First Visit - RM 80",
+    "procedurePrice": "RM 760",
+    "serviceFee": "Registration Service - RM 20",
+    "doctor": "Dr. Priya",
+    "dentition": "Adult",
+    "tooth": "Initial assessment",
+    "clinicalNote": "",
+    "serviceChargeItems": [],
+    "procedureItems": [],
+    "pharmacyItems": [
+      {
+        "name": "Ibuprofen 200 Tablet - Smallest",
+        "quantity": 15,
+        "price": "RM 675"
+      },
+      {
+        "name": "Blumox 500 Capsule - Smallest",
+        "quantity": 11,
+        "price": "RM 1320"
+      }
+    ],
+    "color": "#0B7285"
+  }
+]
